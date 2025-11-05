@@ -1,0 +1,2 @@
+eclipse.preferences.version=1
+org.eclipse.jdt.launching.PREF_VM_XML=<?xml version\="1.0" encoding\="UTF-8"?><vmSettings defaultVM\="57,org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType13,1708078499868" defaultVMConnector\="">\r\n<vmType id\="org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType">\r\n<vm id\="1708006315783" name\="8.0" path\="C\:\\Program Files\\IBM\\WebSphere\\AppClient\\java\\8.0"/>\r\n<vm id\="1708078499868" name\="jdk-11.0.21" path\="C\:\\jdk-11.0.21_windows-x64_bin\\jdk-11.0.21"/>\r\n</vmType>\r\n</vmSettings>

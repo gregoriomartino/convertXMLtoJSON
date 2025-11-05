@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><qualifiedTypeNameHistroy>
+<fullyQualifiedTypeName name="java.net.http.HttpResponse"/>
+<fullyQualifiedTypeName name="java.net.http.HttpRequest"/>
+<fullyQualifiedTypeName name="javax.websocket.Endpoint"/>
+<fullyQualifiedTypeName name="javax.websocket.RemoteEndpoint"/>
+<fullyQualifiedTypeName name="javax.websocket.RemoteEndpoint.Async"/>
+<fullyQualifiedTypeName name="javax.websocket.MessageHandler"/>
+<fullyQualifiedTypeName name="javax.websocket.MessageHandler.Whole"/>
+<fullyQualifiedTypeName name="javax.websocket.RemoteEndpoint.Basic"/>
+<fullyQualifiedTypeName name="javax.websocket.server.ServerEndpoint"/>
+<fullyQualifiedTypeName name="java.lang.Exception"/>
+<fullyQualifiedTypeName name="java.io.IOException"/>
+<fullyQualifiedTypeName name="javax.websocket.ClientEndpoint"/>
+<fullyQualifiedTypeName name="com.employeeevent.acmechat.MessageDecoder"/>
+<fullyQualifiedTypeName name="com.employeeevent.acmechat.Message"/>
+<fullyQualifiedTypeName name="com.employeeevent.acmechat.BasicClient"/>
+<fullyQualifiedTypeName name="com.employeeevent.acmechat.ChatSessionController"/>
+<fullyQualifiedTypeName name="javax.xml.bind.JAXB"/>
+<fullyQualifiedTypeName name="it.autostrade.SZP.websocket.test.xml.bean.Variazione"/>
+<fullyQualifiedTypeName name="org.glassfish.tyrus.websockets.WebSocket"/>
+<fullyQualifiedTypeName name="it.autostrade.SZP.websocket.test.WebsocketClientEndpoint"/>
+<fullyQualifiedTypeName name="javax.websocket.ContainerProvider"/>
+<fullyQualifiedTypeName name="jakarta.xml.bind.JAXB"/>
+<fullyQualifiedTypeName name="java.util.logging.LogManager"/>
+<fullyQualifiedTypeName name="org.apache.log4j.BasicConfigurator"/>
+<fullyQualifiedTypeName name="org.apache.log4j.Logger"/>
+<fullyQualifiedTypeName name="org.apache.log4j.Category"/>
+<fullyQualifiedTypeName name="org.apache.log4j.Level"/>
+<fullyQualifiedTypeName name="java.util.logging.Logger"/>
+<fullyQualifiedTypeName name="org.apache.log4j.LogManager"/>
+<fullyQualifiedTypeName name="org.apache.log4j.PropertyConfigurator"/>
+<fullyQualifiedTypeName name="javax.xml.bind.JAXBContext"/>
+<fullyQualifiedTypeName name="javax.xml.bind.Unmarshaller"/>
+</qualifiedTypeNameHistroy>

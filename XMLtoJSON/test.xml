@@ -1,0 +1,14 @@
+<variazione c_gal="01S114">
+	<TAG_LIST>
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_MT_LT03_Fuel_AcLevel" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_MT_TT02_Diesel" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_MT_PT01_Mandata" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_TA_PT03_Tunnel" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_VA_LT01_LVL" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_VA_TT01_T" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_EP_PT02_Mandata" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_TB_PT04_Tunnel" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_EP_AB_Assorbimento" value="0" timestamp="2/1/2024 12:56:18 PM" />
+		<TAG itemname="PLC_StPompaggio_Galleria_Sparvo_Misure_Continue_Test_FT01" value="0" timestamp="2/1/2024 12:56:18 PM" />
+	</TAG_LIST>
+</variazione>
